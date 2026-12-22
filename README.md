@@ -77,7 +77,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) - A practical guide to creating durable, repo-local instructions that agents can repeatedly follow.
 - [Deterministic Context Routing](https://github.com/ai-erp-collab/deterministic-context-routing) - A context-management methodology that routes only the necessary-and-sufficient context to an agent through a deterministic chain (module registry → wiki → session state), cutting overread and context loss on large, under-documented multi-module codebases.
 - [DevProjex](https://github.com/Avazbek22/DevProjex) - GUI, TUI, CLI, and read-only MCP tooling for selecting and exporting structured codebase context with live preview, secret redaction enforced in MCP mode, Git scopes, token budgets, and syntax-aware compression.
-
+- [Inspecting the Harness Before Changing an Agent Behavior](https://notesfromtheloop.com/blog/inspect-harness/) - A workflow for finding every file that defines one agent behavior, bundling them into one artifact, and having a separate model write the instruction so the fix covers what must stay unchanged.
 ### Memory & Knowledge Systems
 
 - [wiki](https://github.com/plasma-ai/wiki) - Indexed Markdown knowledge bases that give agents incremental project context through deterministic indexes, scoped CLI access, and merge handling for parallel edits.
